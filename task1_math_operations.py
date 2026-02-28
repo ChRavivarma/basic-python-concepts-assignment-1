@@ -1,0 +1,6 @@
+f = int(input("Enter the first number: "))
+s = int (input("Enter the second number: "))
+print("Addition: ", (f + s))
+print("Subraction: ", (f - s))
+print("Multiplication: ", (f * s))
+print("Division: %.1f" % (f / s))
